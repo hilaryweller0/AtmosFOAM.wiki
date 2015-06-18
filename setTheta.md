@@ -1,0 +1,1 @@
+Defines an initial `theta` field using Brunt–Väisälä frequencies specified in [environmentalProperties] and reference temperature, T₀=T(z=0) specified in [thermodynamicProperties].
