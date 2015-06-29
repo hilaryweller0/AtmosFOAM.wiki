@@ -7,6 +7,6 @@ To specify N=0.01 everywhere except 2km <= z < 3km in which N=0.02, we could use
 
 where the domain height is 25km.
 
-Theta is calculated as θ=T₀zN²/g in the lowest layer, and similarly for layers above, with T₀ being adjusted appropriately for each.
+Theta is calculated as θ=T₀exp(zN²/g) in the lowest layer, and similarly for layers above, with T₀ being adjusted appropriately for each.
 
 Boundary types are set by `constant/theta_init`, but the boundary values themselves are set by the application.
