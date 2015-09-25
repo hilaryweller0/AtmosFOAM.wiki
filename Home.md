@@ -6,3 +6,6 @@ Welcome to the AtmosFOAM wiki!
 * [[setExnerBalancedH|setExnerBalancedH]]
 * [[setTheta|setTheta]]
 * [[setVelocityField|setVelocityField]]
+
+### Post processing
+* [[gmtFoam|gmtFoam]]
