@@ -4,3 +4,6 @@ Uses [Generic Mapping Tools](http://gmt.soest.hawaii.edu/) to create postscript/
 * Plot vectors: `[Uf_diff vectors 100 1 "gray"]` where `100` is the magnitude rescaling and `1` is the skip (to plot, for example, every n'th vector encountered when iterating over the mesh)
 * Plot mesh: `[none mesh "black"]`
 * Number cells and faces: `[none numbered 0]`
+
+Global tweaks
+* `plotZeroValuePolys [true|false]` -- defaults to `true`.  When set to `false`, rawValue plots do not plot polygons with a value of (or very close to) zero, to speed up plotting.
