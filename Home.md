@@ -7,5 +7,9 @@ Welcome to the AtmosFOAM wiki!
 * [[setTheta|setTheta]]
 * [[setVelocityField|setVelocityField]]
 
+### Mesh generation and verification
+* [[slantMesh|slantMesh]]
+* [[checkCellVolumes|checkCellVolumes]]
+
 ### Post processing
 * [[gmtFoam|gmtFoam]]
