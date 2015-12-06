@@ -8,3 +8,4 @@ Uses [Generic Mapping Tools](http://gmt.soest.hawaii.edu/) to create postscript/
 
 Global tweaks
 * `plotZeroValuePolys [true|false]` -- defaults to `true`.  When set to `false`, rawValue plots do not plot polygons with a value of (or very close to) zero, to speed up plotting.
+* Added functionality for plotting data from cylindrical meshes using cylindrical polar coordinates (to avoid having to use periodic boundary conditions)
