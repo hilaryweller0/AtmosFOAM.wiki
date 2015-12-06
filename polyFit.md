@@ -1,0 +1,1 @@
+Modified FitData.C so that the polynomial fits are 2d if the mesh is 2d in curved geometry (assuming empty front and back patches).
