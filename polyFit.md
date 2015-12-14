@@ -8,4 +8,4 @@ To view owner/neighbour stencil weights, add the following to fvSolution
         interpolationWeightsFaceIndex  <faceI>;
     }
 
-where `<faceI>` is the desired face index.  Two files will be created in the `constant` directory, one for the owner side and another for the neighbour side.
+where `<faceI>` is the desired face index, which can be found using [[gmtFoam]].  Two files will be created in the `constant` directory, one for the owner side and another for the neighbour side.
