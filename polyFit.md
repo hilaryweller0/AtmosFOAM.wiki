@@ -11,6 +11,7 @@ To view owner/neighbour stencil weights, add the following to fvSolution
 where `<faceI>` is the desired face index, which can be found using [[gmtFoam]].  Two files will be created in the `constant` directory, one for the owner side and another for the neighbour side.
 
 To plot the weights, use a gmtFoam script such as this
+
     FoamFile {
         version         1.4;
         format          ascii;
